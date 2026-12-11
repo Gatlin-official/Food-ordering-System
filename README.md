@@ -3,7 +3,7 @@
 **Course:** 24CS2018 — DevOps  
 **Module:** 1 — Fundamentals of DevOps  
 **Project:** Online Food Ordering System  
-**Register number:** Replace `REGNO` with your actual register number.
+**Register number:** URK24CS1029
 
 ## Project overview
 
